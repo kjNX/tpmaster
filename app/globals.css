@@ -1,5 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
+:root {
+  --aqua-font: "Lucida Grande", "Lucida Sans Unicode", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #5c8bba;
+  background-image: radial-gradient(circle at 50% 0%, #82a8cf 0%, #3e6b99 100%);
+  font-family: var(--aqua-font);
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.mac-menubar {
+  background: linear-gradient(to bottom, #ffffff 0%, #e5e5e5 50%, #d4d4d4 51%, #efefef 100%);
+  border-bottom: 1px solid #777;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #000;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+}
+
+.aqua-button {
+  background: linear-gradient(180deg, #99c2ff 0%, #4d8df5 48%, #1a64e6 50%, #3b8bed 100%);
+  border: 1px solid #1a56ad;
+  box-shadow: inset 0 2px 3px rgba(255,255,255,0.7), 0 1px 2px rgba(0,0,0,0.3);
+  border-radius: 16px;
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+  text-shadow: 0 -1px 1px rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: all 0.1s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 16px;
+}
+
+.aqua-button:active {
+  background: linear-gradient(180deg, #7aaaf5 0%, #3074e6 48%, #0d50cc 50%, #2974d6 100%);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.4), 0 1px 1px rgba(255,255,255,0.5);
+}
+
+.aqua-scrollbar::-webkit-scrollbar { width: 16px; }
+.aqua-scrollbar::-webkit-scrollbar-track { background: #e1e1e1; border-left: 1px solid #a0a0a0; }
+.aqua-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(to right, #b4d6fb 0%, #8db8f9 20%, #6896f2 50%, #5281ea 80%, #7caaf6 100%);
+  border: 1px solid #4a75d5; border-radius: 8px;
+  box-shadow: inset 0 1px 2px rgba(255,255,255,0.8), inset 0 -1px 1px rgba(0,0,0,0.2);
+}
+.aqua-scrollbar::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(to right, #91c2fa 0%, #6da1f6 20%, #4b7bee 50%, #3867e3 80%, #6194f1 100%);
+}
+
+.project-item {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid #bbb;
+  box-shadow: inset 0 1px 0 white, 0 1px 3px rgba(0,0,0,0.05);
+  transition: all 0.2s;
+}
+.project-item:hover { background-color: #ffffff; border-color: #888; }
+
+.aqua-input {
+  background: #ffffff; border: 1px solid #777; border-top-color: #555;
+  box-shadow: inset 0 2px 3px rgba(0,0,0,0.1); border-radius: 4px;
+  padding: 6px 10px; font-size: 13px; width: 100%; outline: none;
+}
+.aqua-input:focus {
+  border-color: #4a90e2; box-shadow: inset 0 2px 3px rgba(0,0,0,0.1), 0 0 0 2px rgba(74, 144, 226, 0.4);
+}
+
+.aqua-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 12px; }
+.aqua-table th {
+  background: linear-gradient(180deg, #f8f8f8 0%, #e4e4e4 100%);
+  border: 1px solid #ccc; border-bottom: 1px solid #999;
+  padding: 6px 10px; font-weight: 600; color: #333; box-shadow: inset 0 1px 0 white;
+}
+.aqua-table td { border: 1px solid #ddd; padding: 6px 10px; color: #444; }
+.aqua-table tr:nth-child(even) { background-color: #f6faff; }
+.aqua-table tr:nth-child(odd) { background-color: #ffffff; }
+.aqua-table tr:hover { background-color: #eaf1f9; }
+
+.aqua-modal-backdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.25); z-index: 100;
+  display: flex; justify-content: center; align-items: center;
+}
+.aqua-modal {
+  background: #e8e8e8; border-radius: 6px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.7);
+  border: 1px solid #777; width: 550px; max-width: 90vw;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.aqua-modal-header {
+  background: linear-gradient(to bottom, #ffffff 0%, #e6e6e6 49%, #d3d3d3 50%, #eaeaea 100%);
+  border-bottom: 1px solid #888; padding: 6px 12px; font-weight: 600; text-align: center;
+  font-size: 13px; color: #222; text-shadow: 0 1px 0 rgba(255,255,255,0.7);
+}
+
+/*
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -24,3 +134,4 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+*/
